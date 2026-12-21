@@ -12,6 +12,38 @@ expires.
 Built for Build with Agora, Track 4. Design spec: [kaun-katega-taarpati-spec.md](kaun-katega-taarpati-spec.md).
 Engineering rules: [AGENTS.md](AGENTS.md).
 
+**Featured on Agora Voice AI Recipes:** Agora lists this project in its official
+recipe collection, at
+<https://recipes.agora.io/recipes/kaun-katega-taarpati>. Browse the full
+collection at <https://recipes.agora.io/>.
+
+![The set mid-round: two of five wires cut, five minutes left, Amitabh bhai at the table](docs/screenshots/03-round.jpg)
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/01-title.jpg" alt="Title screen: open a new room or reopen an existing one"></td>
+    <td><img src="docs/screenshots/02-lobby.jpg" alt="Lobby: room code and QR code for players to join on their phones"></td>
+  </tr>
+  <tr>
+    <td align="center">Title screen</td>
+    <td align="center">Lobby: players scan the QR code to join</td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/04-host-speaking.jpg" alt="Amitabh bhai's line shown as a caption over the wire board"></td>
+    <td><img src="docs/screenshots/05-defused.jpg" alt="Defused: all five wires cut with 23 seconds left"></td>
+  </tr>
+  <tr>
+    <td align="center">The host's lines appear as captions</td>
+    <td align="center">Defused: all five wires cut</td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="docs/screenshots/06-phat-gaya.jpg" alt="Phat gaya: the clock ran out and the confetti charge went off"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">Phat gaya: the clock ran out</td>
+  </tr>
+</table>
+
 **Live:** <https://kaun-katega-taarpati.onrender.com> — Render, one long-lived
 Node process. Serverless hosts cannot run a round at all: the room lives in
 memory and the SSE stream stays open for the whole six minutes
